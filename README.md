@@ -29,7 +29,7 @@ Work through the words due for review. Think of your answer, reveal the solution
 ## Features
 
 - **Personal Dictionary** — save words with an example sentence and context
-- **AI Exercises** — 3 exercise types generated per word (fill-in-the-blank, real-world usage, sentence rewrite) using GPT-4o-mini
+- **AI Exercises** — 3 exercise types generated per word (fill-in-the-blank, real-world usage, sentence rewrite) using GPT-4o
 - **Practice Mode** — work through exercises one at a time, reveal answers, and mark yourself correct or incorrect
 - **Spaced Repetition** — correct answers double the review interval; incorrect answers reset it to 1 day
 
@@ -38,7 +38,7 @@ Work through the words due for review. Think of your answer, reveal the solution
 - **Frontend/Backend** — Next.js 14 (App Router), TypeScript, Tailwind CSS
 - **UI Components** — shadcn/ui (Radix UI primitives)
 - **Database & Auth** — Supabase (PostgreSQL + email/password auth)
-- **AI** — OpenAI `gpt-4o-mini`
+- **AI** — OpenAI `gpt-4o`
 - **Deployment** — Vercel
 
 ## Getting Started
