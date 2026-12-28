@@ -2,6 +2,30 @@
 
 A vocabulary learning app that helps you capture new words, practice them with AI-generated exercises, and retain them through spaced repetition.
 
+![WordMax dashboard with word stats, a practice prompt and the list of saved words](docs/screenshots/dashboard.webp)
+
+## How It Works
+
+### 1. Add a word
+
+Save a word you came across, optionally with the sentence and where you found it. The AI uses that context to write more relevant exercises.
+
+![Add word form with fields for the word, an example sentence and where it was encountered](docs/screenshots/add-word.webp)
+
+### 2. Get AI-generated exercises
+
+Each word gets fill-in-the-blank, real-world usage and sentence rewrite exercises. Expand a word on the dashboard to see them, or regenerate a fresh set at any time.
+
+![The word "Delineate" expanded on the dashboard to show its exercises](docs/screenshots/word-exercises.webp)
+
+### 3. Practice what's due
+
+Work through the words due for review. Think of your answer, reveal the solution and explanation, then mark how you did. Your results decide when each word comes back.
+
+| Question | Answer and self-assessment |
+| :---: | :---: |
+| ![Practice question with a Reveal Answer button](docs/screenshots/practice-question.webp) | ![Revealed answer and explanation with Needs work and Got it buttons](docs/screenshots/practice-answer.webp) |
+
 ## Features
 
 - **Personal Dictionary** — save words with an example sentence and context
